@@ -1,0 +1,52 @@
+{
+  "name": "@humanitzer/mcp",
+  "version": "0.1.0",
+  "description": "Stdio MCP server for Humanitzer (humanize, detect, history).",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "humanitzer-mcp": "./dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@humanitzer/sdk": "^0.1.0"
+  },
+  "scripts": {
+    "build": "rm -rf dist && tsc -p tsconfig.json && chmod +x dist/index.js",
+    "test": "node --import tsx --test test/*.test.ts"
+  },
+  "author": "Humanitzer (https://humanitzer.com)",
+  "homepage": "https://github.com/humanitzer/mcp#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/humanitzer/mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/humanitzer/mcp/issues"
+  },
+  "keywords": [
+    "humanitzer",
+    "ai-humanizer",
+    "ai-detector",
+    "ai-detection",
+    "humanize",
+    "mcp",
+    "model-context-protocol",
+    "claude"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.23.16",
+    "typescript": "^6.0.3"
+  }
+}

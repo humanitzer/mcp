@@ -54,7 +54,7 @@ async function callTool(name: string, a: Record<string, unknown>) {
         : await hz.history(a as { kind?: 'humanize' | 'detect'; limit?: number; cursor?: number });
     return { content: [{ type: 'text', text: JSON.stringify(r) }], structuredContent: r };
   } catch (err) {
-    const msg = err instanceof HumanitzerError ? `${err.code}: ${err.message}` : String(err);
+    const msg = err instanceof HumanitzerError ? `${err.code}: ${err.message}${err.details?.upgrade_url ? ` Upgrade: ${err.details.upgrade_url}` : ''}` : String(err);
     return { content: [{ type: 'text', text: msg }], isError: true };
   }
 }

@@ -1,6 +1,6 @@
 {
   "name": "@humanitzer/mcp",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Stdio MCP server for Humanitzer (humanize, detect, history).",
   "license": "MIT",
   "type": "module",
